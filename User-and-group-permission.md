@@ -14,16 +14,18 @@ We can see the permission sets.
 - user --> binodraj-pandey -->will have read and write permission (rw-)
 - group --> anyone in the BEBIT\Domain group --> will have only read permission (r--)
 - rest of the world --> will have only read permission (r--)
-
+```
 octal value
 1 --> execute
 2 --> write
 4 --> read
+```
 So based on the above
-- If we have a number 1, we will have execute permission. 
+```
 - If we have a number 5 we have read and execute permission.
-- If we have a number 7 we have all read write and execute permission'
 - If we ahve a number 6 we have read and write permission
+- If we have a number 7 we have all read write and execute permission'
+```
 eg: for -rw-r--r-- set -->644 where 6 is for a user, 4 is for user group and last 4 is for rest of the world.
 
 3. Modify the permission
