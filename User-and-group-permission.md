@@ -4,13 +4,17 @@
 
 2. List out the result with file permission
 ```
-$ls -l
+$ls -al
 total 16
 -rw-r--r--  1 binodraj-pandey  BEBIT\Domain Users  2326 Sep 12 12:12 gram-agent.yaml
 -rw-r--r--  1 binodraj-pandey  BEBIT\Domain Users   743 Sep 10 19:46 log4j2.xml
 -rw-r--r--  1 binodraj-pandey  BEBIT\Domain Users     0 Sep 12 12:54 new-file.sh
 ```
+where a is used to show hidden file which will starts from . like .gitignore
+l is used to list the result with permission.
+
 We can see the permission sets.
+
 - user --> binodraj-pandey -->will have read and write permission (rw-)
 - group --> anyone in the BEBIT\Domain group --> will have only read permission (r--)
 - rest of the world --> will have only read permission (r--)
