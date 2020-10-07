@@ -162,8 +162,9 @@ Print pattern matching line
 ```
 $ sed -n '/funny/p' text.txt
 5 funny 0
-``
-### 13. case insensitive (MAC does not support so use gnu sed with the following command)
+```
+### 13. case insensitive
+ (MAC does not support so use gnu sed with the following command)
 ```
 $ gsed 's/Tiny/Mini/gi' text.txt 
 10 Mini toes
