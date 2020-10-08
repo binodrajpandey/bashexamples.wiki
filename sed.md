@@ -173,5 +173,13 @@ this is that
 one two three
 tree twice
 ```
-
+### 14. Change line
+```
+$ gsed '/tiny/c\i changed it' text.txt
+i changed it
+this is that
+5 funny 0
+one two three
+tree twice
+```
 
