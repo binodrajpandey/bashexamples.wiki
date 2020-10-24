@@ -4,7 +4,8 @@ In Linux, everything is a file. Regular file, directory, or even devices, all of
 2. Standard Output(FD=1)
 3. Standard Error(FD=2)
 
-1. STDOUT redirect
+### Commands
+#### 1. STDOUT redirect
 ```
 date 1>stdout.log
 ```
@@ -19,13 +20,13 @@ File content has
 Sat Oct 24 12:30:24 JST 2020
 Sat Oct 24 12:32:29 JST 2020
 ```
-2. STDERR redirect
+#### 2. STDERR redirect
 ```
 ls -l randomfile.txt 2>stdout.log
 cat stdout.log
 ls: randomfile.txt: No such file or directory
 ```
-3. Redirect both STDOUT and STDERR 
+#### 3. Redirect both STDOUT and STDERR 
 ```
 (date; ls -al random) &>stdout.log
 ```
