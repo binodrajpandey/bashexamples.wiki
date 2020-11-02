@@ -17,3 +17,5 @@ readonly NAME
 ```
 unset NAME
 ```
+## 5. Special variable
+https://www.tutorialspoint.com/unix/unix-special-variables.htm
