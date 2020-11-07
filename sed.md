@@ -186,4 +186,9 @@ this is that
 one two three
 tree twice
 ```
-
+### 15. using file
+```
+echo -e "1d\n2d\n5d" > commands.txt
+sed -f commands.txt books.txt
+``` 
+Deletes 1st, 2nd and 5th line.
