@@ -149,6 +149,10 @@ $ sed '2,4d' text.txt
 10 tiny toes
 tree twice
 ```
+Delete 1st and 3rd line
+```
+sed -e '1d' -e '3d' text.txt
+```
 ### 12. Print lines
 ```
 $ sed -n '1p' text.txt
