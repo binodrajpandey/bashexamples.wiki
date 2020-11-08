@@ -32,3 +32,9 @@ $chmod o+wx,u-x,g = rx testfile
 $ls -l testfile
 -rw-r-xrwx  1 amrood   users 1024  Nov 2 00:10  testfile
 ```
+### 6. Change owner and group
+```
+chown USER FILE
+chown :GROUP FILE
+chown USER:GROUP FILE
+```
