@@ -16,3 +16,7 @@ sftp -oPort=custom_port sammy@your_server_ip_or_remote_hostname
 get remoteFile localFile
 put localFile remoteFile
 ```
+With private file
+```
+sftp -i <private-file> <user>@<host>
+```
